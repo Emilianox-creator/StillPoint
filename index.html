@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#efefe9"><link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css"><title>STILLPOINT</title>
+</head>
+<body>
+  <canvas id="field" aria-label="Sala de juego en primera persona"></canvas>
+  <header><b><i class="mark"></i> STILLPOINT</b><span>FPS TÁCTICO <i class="dot"></i> LOCAL</span></header>
+  <main id="panel">
+    <small id="kicker">EL MINUTO PRESTADO</small>
+    <h1 id="title">STILL<span>POINT</span></h1>
+    <p id="message">Tu movimiento marca el tiempo.</p>
+    <section id="journal" aria-label="Historia">
+      <small id="source"></small><p id="passage"></p>
+    </section>
+    <details id="selector"><summary id="roomListLabel">Elegir capítulo</summary>
+      <nav id="rooms" aria-label="Elegir capítulo"></nav>
+    </details>
+    <button id="primary">Entrar a la sala <b>↗</b></button>
+    <button id="alternate" class="plain" hidden></button>
+    <button id="settings" class="plain">Ajustes</button>
+    <section id="options" hidden>
+      <label>Sensibilidad <input id="sense" type="range"><output></output></label>
+      <label>Volumen <input id="volume" type="range"><output></output></label>
+      <label>Campo visual <input id="fov" type="range"><output></output></label>
+    </section>
+    <button id="home" class="plain" hidden>Volver al inicio</button>
+    <footer>WASD · Mover　 /　 Mouse · Mirar<br>Clic · Disparar　 F · Golpear　 E · Recoger　 Q · Lanzar</footer>
+  </main>
+  <aside id="plate"><small>DIQUE NORTE</small><strong id="plateName"></strong></aside>
+  <section id="hud" hidden><div id="sight"></div><div id="hint"></div>
+    <div class="strip"><b id="room"></b><span id="count"></span><b id="hand"></b>
+    <label>TIEMPO <meter id="meter" min="0" max="100"></meter></label></div>
+  </section>
+  <pre id="debug" hidden></pre>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
