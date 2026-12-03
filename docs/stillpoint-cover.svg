@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title description">
+  <title id="title">STILLPOINT — El minuto prestado</title>
+  <desc id="description">Un reloj detenido sobre la silueta geométrica de un dique, atravesado por una aguja roja.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#172324"/>
+      <stop offset="1" stop-color="#0c1416"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#304847"/>
+      <stop offset="1" stop-color="#172727"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d6e0d9" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="scene">
+      <circle cx="850" cy="244" r="205"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="500" fill="url(#background)"/>
+  <rect width="1200" height="500" fill="url(#grid)"/>
+  <path d="M0 448H1200" stroke="#c6d4cc" stroke-opacity=".17"/>
+
+  <g fill="none" stroke="#b8cbc1">
+    <circle cx="850" cy="244" r="205" stroke-opacity=".09"/>
+    <circle cx="850" cy="244" r="174" stroke-opacity=".19"/>
+    <circle cx="850" cy="244" r="146" stroke-opacity=".09" stroke-dasharray="2 8"/>
+    <circle cx="850" cy="244" r="6" fill="#dbe4dc" stroke="none"/>
+  </g>
+
+  <g stroke="#c4d2c9" stroke-opacity=".45" stroke-width="2">
+    <path d="M850 46v13M850 429v13M652 244h13M1035 244h13"/>
+    <path d="m710 104 9 9M981 375l9 9M990 104l-9 9M719 375l-9 9"/>
+  </g>
+
+  <g clip-path="url(#scene)">
+    <path d="M630 354h450v130H630z" fill="url(#water)"/>
+    <path d="M630 354h450" stroke="#84a59a" stroke-opacity=".62"/>
+    <path d="M650 369h75m20 0h110m28 0h73m26 0h66m14 0h76" stroke="#b3c9bd" stroke-opacity=".23"/>
+    <path d="M648 386h120m26 0h54m23 0h105m28 0h82m18 0h35" stroke="#b3c9bd" stroke-opacity=".12"/>
+
+    <path d="M642 365v-93h56v47h46v-92h54v92h49v-64h48v64h49v-94h54v94h48v-53h53v99z" fill="#233536"/>
+    <path d="M642 365v-93h56v47h46v-92h54v92h49v-64h48v64h49v-94h54v94h48v-53h53v99" fill="none" stroke="#819b90" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M710 319v46m48-92v92m55-46v46m48-64v64m49-46v46m54-94v94m48-46v46m53-53v53" stroke="#a9bcb0" stroke-opacity=".28"/>
+    <path d="M622 365h464" stroke="#d2ded5" stroke-opacity=".45" stroke-width="2"/>
+  </g>
+
+  <path d="M850 244 942 127" stroke="#b63824" stroke-width="3"/>
+  <path d="m942 127-3 17-11-9z" fill="#b63824"/>
+  <circle cx="850" cy="244" r="10" fill="#b63824"/>
+  <circle cx="850" cy="244" r="3" fill="#f1eee5"/>
+
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="78" y="94" fill="#c1d0c6" font-size="12" font-weight="700" letter-spacing="4">DIQUE NORTE  /  06:14</text>
+    <path d="M78 119h44" stroke="#b63824" stroke-width="3"/>
+    <text x="72" y="211" fill="#f0f1e9" font-size="74" font-weight="800" letter-spacing="-5">STILLPOINT</text>
+    <text x="79" y="249" fill="#d46a52" font-size="15" font-weight="700" letter-spacing="5">EL MINUTO PRESTADO</text>
+    <text x="80" y="315" fill="#b7c6bd" font-size="17" letter-spacing=".4">EL DIQUE GUARDA UN MINUTO.</text>
+    <text x="80" y="344" fill="#b7c6bd" font-size="17" letter-spacing=".4">TÚ DECIDES CUÁNTO DURA.</text>
+    <text x="80" y="421" fill="#84968d" font-size="11" font-weight="700" letter-spacing="3">8 SALAS  ·  3 ACTOS  ·  2 FINALES</text>
+
+    <text x="988" y="166" fill="#d5ded6" font-size="11" font-weight="700" letter-spacing="2">PULSO</text>
+    <text x="988" y="188" fill="#d46a52" font-size="18" font-weight="700" letter-spacing="1">03%</text>
+    <text x="988" y="413" fill="#b9c9bf" font-size="10" font-weight="700" letter-spacing="2">EL TIEMPO ESPERA</text>
+  </g>
+</svg>

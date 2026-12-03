@@ -1,29 +1,103 @@
-# STILLPOINT
-Campaña «El minuto prestado». Ocho salas de combate en primera persona. Tu movimiento, giro y acciones aceleran el mundo. Al soltar los controles, la simulación baja al 3 %. Un impacto elimina a cualquier agente o al jugador.
+<div align="center">
+  <h1>STILLPOINT</h1>
+  <p><strong>EL MINUTO PRESTADO</strong></p>
+  <p><em>El dique guarda un minuto. Tú decides cuánto dura.</em></p>
+  <p><code>8 SALAS</code> &nbsp;·&nbsp; <code>3 ACTOS</code> &nbsp;·&nbsp; <code>2 FINALES</code>&nbsp;·&nbsp; <code>VIBECODE</code>&nbsp;·&nbsp; <code>PROMPT-MADE</code></p>
+  <img src="docs/stillpoint-cover.svg" alt="STILLPOINT: un reloj detenido sobre la silueta del dique Norte, atravesado por una aguja roja." width="100%">
+</div>
 
-## La campaña
-Vera vuelve al dique donde desapareció su hermana hace nueve años. Entra en Umbral para empezar la historia, lee el hallazgo al despejar cada sala y pulsa Continuar para abrir el siguiente capítulo. La lectura se hace con la simulación detenida. Tras la última sala, elige el destino de la cinta para leer tu epílogo.
+<br>
 
-El selector permite volver directamente a cualquier capítulo. Si cierras la página, puedes retomar la campaña eligiendo la sala que recuerdes. Los custodios y sus fragmentos son azul marino. El destello ámbar anuncia su ataque.
+> **MUÉVETE. EL MUNDO CORRE.**
+>
+> **DETENTE. EL MUNDO CASI SE DETIENE.**
+>
+> La simulación cae al **3 %** cuando sueltas los controles. Un impacto basta.
 
-## Actualizar desde la edición de tres salas
-Con el servidor detenido, copia la carpeta src y el nuevo index.html encima de los de tu proyecto instalado. Ejecuta `npm run build` y `npm run play`. La actualización usa exactamente las mismas dependencias.
+---
 
-## Instalación y arranque
-Clona el repositorio o descomprime el ZIP. Abre Terminal dentro de STILLPOINT, junto a package.json. Requiere Node 20.19+ de la rama 20, o Node 22.12+ según el campo engines. Se verificó con Node 24.22.3.
-1. Comprueba las herramientas con `node -v` y `npm -v`.
-2. Ejecuta `mkdir -p .tmp` y después `export TMPDIR="$PWD/.tmp"` para usar temporales locales en esa terminal.
-3. Ejecuta `npm ci` para instalar las dependencias exactas de `package-lock.json`. El comando usa el registro oficial de npm y crea `node_modules`.
-4. Ejecuta `npm run build` y luego `npm run play`. Abre http://127.0.0.1:4173. Puedes desconectar internet. Ctrl+C detiene el servidor.
-5. Para editar con recarga automática, ejecuta `npm run dev` y abre http://127.0.0.1:5173.
+## Un minuto. Seis voces. Ninguna salida.
 
-Los dos servidores exigen su puerto y escuchan en loopback. La versión compilada carga todo al abrir la página. No hay telemetría, fuentes externas ni descargas durante la partida. `.npmrc` guarda la caché de npm dentro del proyecto y desactiva los scripts de instalación; `.gitignore` evita incluir esa caché y los archivos generados en Git. Los ajustes duran mientras la página esté abierta.
+La víspera de la demolición del dique Norte, Vera vuelve al lugar donde desaparecieron su hermana Inés y otros cinco trabajadores. Queda una cinta: un registro imposible, atrapado en el minuto del accidente.
 
-## Controles
-WASD mueve. Mouse mira. Clic dispara o golpea con las manos o el núcleo. F siempre golpea. E recoge el objeto más cercano al alcance y deja el anterior en su sitio. Q lanza el objeto equipado. Recupera las armas del suelo para conseguir munición. R reinicia, P o Esc pausa, F3 alterna diagnóstico (Fn+F3 según tu teclado). Cambiar de pestaña pausa la partida.
+En **STILLPOINT**, el tiempo no es un cronómetro al margen de la acción: **es la consecuencia de la acción**. Avanza, gira, dispara. El mundo acelera contigo. Suelta los controles y tendrás un instante para leer el peligro, encontrar una ruta o decidir si vale la pena moverse.
 
-## Problemas comunes
-- Mouse libre. Pulsa Reanudar dentro de la pestaña. Esc libera el mouse.
-- Pantalla sin 3D. Comprueba WebGL 2 y la aceleración gráfica del navegador.
-- Puerto ocupado. Detén la instancia previa con Ctrl+C. Usa la URL del modo elegido.
-- Disparo bloqueado. Revisa munición y cadencia. El enfriamiento también avanza con el reloj del mundo.
+Cada encuentro es un pulso entre dos riesgos: esperar demasiado o dar un paso de más.
+
+## El dique, acto por acto
+
+| I · La llamada | II · El parte | III · La salida |
+|---|---|---|
+| Umbral | Aforo | Cámara seca |
+| Contrapeso | Archivo de turnos | Esclusa cero |
+| Meridiano | Derivación |  |
+
+Despeja cada sala para descubrir qué ocurrió. Cuando termine el último encuentro, el destino de la cinta —y de sus voces— queda en tus manos. Hay **dos finales**.
+
+Puedes elegir cualquier capítulo desde el selector. No hay guardado automático entre sesiones: si regresas más tarde, elige la sala donde quieras continuar.
+
+## Entra al dique
+
+**Necesitas:** Node.js **20.19+** de la rama 20, o **22.12+**; y un navegador compatible con **WebGL 2** y Pointer Lock.
+
+```sh
+cd STILLPOINT
+npm ci
+npm run dev
+```
+
+Abre [127.0.0.1:5173](http://127.0.0.1:5173) y pulsa **Entrar a la sala**. Para jugar, haz clic en la página cuando el navegador solicite capturar el ratón.
+
+### Ejecutar la versión de producción
+
+Desde la carpeta del proyecto, después de instalar las dependencias:
+
+```sh
+npm run build
+npm run play
+```
+
+Abre [127.0.0.1:4173](http://127.0.0.1:4173). La compilación queda en `dist/`; durante la partida no hay telemetría, fuentes externas ni descargas. Ambos servidores se enlazan solo a tu equipo. `Ctrl+C` los detiene.
+
+`npm ci` instala las versiones exactas de [`package-lock.json`](package-lock.json). La caché de npm se guarda en `.npm-cache/` y los archivos locales generados están excluidos por [`.gitignore`](.gitignore).
+
+## Manual de supervivencia
+
+| Control | Acción |
+|---|---|
+| `W` `A` `S` `D` | Moverse |
+| Ratón | Mirar |
+| Clic izquierdo | Disparar o atacar con lo que llevas |
+| `F` | Golpear |
+| `E` | Recoger lo que está cerca; el objeto anterior queda en el suelo |
+| `Q` | Lanzar el objeto equipado |
+| `R` | Reiniciar el encuentro |
+| `P` / `Esc` | Pausar; `Esc` también libera el ratón |
+| `F3` | Mostrar u ocultar el diagnóstico |
+
+Las armas que encuentres pueden tener munición. Desde **Ajustes** puedes cambiar sensibilidad, volumen y campo visual. Cambiar de pestaña pausa la partida.
+
+## Si el dique no responde
+
+- **Pantalla sin escena:** comprueba que WebGL 2 y la aceleración gráfica estén habilitados.
+- **Ratón sin capturar:** pulsa **Reanudar** dentro de la página. `Esc` libera Pointer Lock.
+- **Puerto ocupado:** detén la instancia anterior con `Ctrl+C`.
+- **Disparo bloqueado:** revisa la munición y la cadencia. El enfriamiento también sigue el reloj del mundo.
+
+## Bajo la superficie
+
+| Módulo | Qué guarda |
+|---|---|
+| [`src/levels.js`](src/levels.js) | La historia, las ocho salas y los dos finales |
+| [`src/time.js`](src/time.js) · [`src/config.js`](src/config.js) | El reloj y sus parámetros |
+| [`src/main.js`](src/main.js) | El bucle, los controles y los estados de juego |
+| [`src/combat.js`](src/combat.js) | Encuentros y combate |
+| [`src/art.js`](src/art.js) · [`src/relief.js`](src/relief.js) | Escena, arte y motivos visuales |
+| [`src/audio.js`](src/audio.js) | Audio sintetizado |
+| [`TUNING.md`](TUNING.md) | Guía para ajustar la simulación |
+
+Módulos ES, [Three.js](https://threejs.org/) y [Vite](https://vite.dev/). Sin servicios de juego ni backend: el dique entero vive en tu navegador.
+
+<div align="center">
+  <sub>NO CORRAS PARA GANAR TIEMPO. CORRE PORQUE EL TIEMPO YA TE ENCONTRÓ.</sub>
+</div>
